@@ -4,7 +4,7 @@
 % number must be re-checked against those files before submission.
 % Draft only: font expansion off until the ACM fonts (texlive-fonts-extra) are installed.
 \PassOptionsToPackage{expansion=false}{microtype}
-\documentclass[sigconf,review,anonymous]{acmart}
+\documentclass[sigconf]{acmart}
 \usepackage{booktabs}
 \usepackage{graphicx}
 \graphicspath{{../phase2/figures/}}
@@ -15,6 +15,7 @@
 \newcommand{\answer}[2]{\par\smallskip\noindent\fbox{\parbox{0.95\linewidth}{\textbf{Answer to #1.} #2}}\par\smallskip}
 \definecolor{findgreen}{RGB}{255, 103, 31}
 \newcommand{\best}[1]{\textbf{\textcolor{findgreen}{#1}}}   % a main finding in a table
+
 
 \setcopyright{none}
 \acmConference[ICPE '27]{ACM/SPEC International Conference on Performance Engineering}{2027}{}
@@ -27,8 +28,45 @@
 
 \title{Diluted, Not Removed: How System Limits Slow Down AI Coding Agents}
 
-\author{Anonymous Author(s)}
-\affiliation{\institution{Anonymous Institution}\country{}}
+\author{Yuvraj Sehgal}
+\orcid{0009-0002-1980-604X}
+\affiliation{%
+  \institution{Brock University}
+  \department{Department of Computer Science}
+  \city{St.\ Catharines}
+  \state{Ontario}
+  \country{Canada}}
+\email{ys19rk@brocku.ca}
+
+\author{Sneh Patel}
+\orcid{0000-0002-1985-8715}
+\affiliation{%
+  \institution{Brock University}
+  \department{Department of Computer Science}
+  \city{St.\ Catharines}
+  \state{Ontario}
+  \country{Canada}}
+\email{sp18oo@brocku.ca}
+
+\author{Mahsa Panahandeh}
+\orcid{0000-0002-6369-8982}
+\affiliation{%
+  \institution{University of Ottawa}
+  \department{School of Electrical Engineering and Computer Science}
+  \city{Ottawa}
+  \state{Ontario}
+  \country{Canada}}
+\email{mpanahan@uottawa.ca}
+
+\author{Naser Ezzati-Jivan}
+\orcid{0000-0003-1435-6297}
+\affiliation{%
+  \institution{Brock University}
+  \department{Department of Computer Science}
+  \city{St.\ Catharines}
+  \state{Ontario}
+  \country{Canada}}
+\email{nezzatijivan@brocku.ca}
 
 \begin{abstract}
 Cloud platforms run AI coding agents in containers with fixed CPU and
