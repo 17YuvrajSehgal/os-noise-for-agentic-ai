@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://doi.org/10.5281/zenodo.24490509"><img alt="Dataset on Zenodo" src="https://img.shields.io/badge/dataset-10.5281%2Fzenodo.24490509-1f6feb"></a>
-  <a href="#paper"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b"></a>
+  <a href="https://arxiv.org/abs/2612.33685"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2612.33685-b31b1b"></a>
   <img alt="Runs" src="https://img.shields.io/badge/agent%20runs-2%2C199-2ea44f">
   <img alt="Kernel traces" src="https://img.shields.io/badge/LTTng%20kernel%20traces-2%2C159-8250df">
   <img alt="License" src="https://img.shields.io/badge/code-MIT-lightgrey">
@@ -123,17 +123,20 @@ babeltrace2 --clock-gmt r_cpu/<run>/trace | gzip > trace.txt.gz
 
 > **Diluted, Not Removed: How System Limits Slow Down AI Coding Agents**
 >
-> Preprint: `arXiv:XXXX.XXXXX` *(placeholder, the link will be added here)*
+> Yuvraj Sehgal, Sneh Patel, Mahsa Panahandeh, Naser Ezzati-Jivan
+>
+> Preprint: [arXiv:2612.33685](https://arxiv.org/abs/2612.33685)
 >
 > Dataset: <https://doi.org/10.5281/zenodo.24490509>
 
 ```bibtex
 @misc{diluted-not-removed,
   title  = {Diluted, Not Removed: How System Limits Slow Down AI Coding Agents},
-  author = {TODO},
+  author = {Sehgal, Yuvraj and Patel, Sneh and Panahandeh, Mahsa and Ezzati-Jivan, Naser},
   year   = {2026},
-  note   = {arXiv:XXXX.XXXXX (placeholder)},
-  doi    = {10.5281/zenodo.24490509}
+  eprint = {2612.33685},
+  archivePrefix = {arXiv},
+  url    = {https://arxiv.org/abs/2612.33685}
 }
 ```
 
